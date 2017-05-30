@@ -10,4 +10,4 @@ Welcome to the day3 wiki!
 | 13:30 - 14:30 | **Minikube/Openshift** *[Demo/Hands-on]*               |
 | 14:30 - 15:00 | **Container & DevOps/CI/CD** *[Presentation]* |
 | 15:00 - 15:30 | <span style="color:green">COFFEE BREAK</span> |
-| 15:30 - 16:30 | **Openshift CD/CD** *[Hands-on]*              |
+| 15:30 - 16:30 | **Openshift CD/CD** *[Hands-on]* CANCELLED             |
